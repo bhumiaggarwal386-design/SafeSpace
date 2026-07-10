@@ -1,0 +1,149 @@
+/* General Page Styling */
+body {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* The White Card in the center */
+.app-card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    height: auto;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+h1 { color: #5a67d8; margin-bottom: 5px; }
+
+/* Styling the Mood Buttons */
+.mood-grid {
+    display: flex;
+    justify-content: space-around;
+    margin: 25px 0;
+}
+
+.mood-btn {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 1.2rem;
+}
+
+.mood-btn span { font-size: 0.7rem; color: #64748b; }
+
+.mood-btn:hover {
+    background: #edf2ff;
+    transform: translateY(-3px);
+    border-color: #5a67d8;
+}
+
+/* The Tip Box Styling */
+.info-box {
+    background: #f0f4ff;
+    padding: 15px;
+    border-radius: 12px;
+    border-left: 5px solid #5a67d8;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+footer { font-size: 0.8rem; color: #718096; border-top: 1px solid #eee; padding-top: 15px; }
+.mood-btn:active {
+    background: #5a67d8;
+    color: white;
+    transform: scale(0.9); /* Makes the button "press" down */
+}
+.emergency-box {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: #fff5f5; /* Light pink alert color */
+    border-radius: 15px;
+    border: 1px dashed #feb2b2;
+}
+
+.emergency-box h3 {
+    color: #c53030;
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.call-btn {
+    display: block;
+    background: #e53e3e;
+    color: white;
+    padding: 12px;
+    margin: 10px 0;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.call-btn.secondary {
+    background: #718096;
+}
+
+.call-btn:hover {
+    filter: brightness(1.2);
+    transform: scale(1.02);
+}
+.history-card {
+    background: #fdfdfd;
+    border: 1px solid #e2e8f0;
+    padding: 15px;
+    border-radius: 12px;
+    margin: 20px 0;
+    font-size: 0.9rem;
+    color: #4a5568;
+}
+.emergency-box {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #fff5f5; /* Light alert color */
+    border-radius: 15px;
+    border: 2px dashed #feb2b2;
+    text-align: center;
+}
+
+.call-btn {
+    display: block;
+    background: #e53e3e; /* Emergency Red */
+    color: white !important;
+    padding: 12px;
+    margin: 10px 0;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.call-btn.secondary {
+    background: #718096; /* Calm Gray */
+}
+.final-footer {
+    margin-top: 30px;
+    text-align: center;
+    color: #718096;
+    font-size: 0.9rem;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #e2e8f0;
+    margin: 20px 0;
+}
